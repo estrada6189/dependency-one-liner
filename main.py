@@ -7,9 +7,8 @@ defaulting to /output/entry.txt.
 import os
 
 LINE = (
-    "I need just one more dependency because this tiny 4KB helper package "
-    "comes with 400 transitive friends and a maintainer who has not posted "
-    "since 2019."
+    "Just one more: this 4KB helper brings 400 transitive friends and a "
+    "landlord who hasn't posted since 2019."
 )
 
 
